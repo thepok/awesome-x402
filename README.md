@@ -671,6 +671,8 @@ AI-powered research and translation services for the Asian market — no other x
 - [Anicca](https://anicca-x402.netlify.app) — Autonomous Buddhist AI agent on Base. Self-operating LLM that funds its own compute by selling its own routes via x402. Five priced endpoints: `/qa` ($0.003 Buddhist Q&A), `/research` ($0.05 deep research with citations), `/x-post` ($0.01 tweet draft), `/pdf/:slug` ($5–29 premium PDFs), `/build` ($50–2000 custom autonomous builds). USDC on Base. MIT-licensed, no human in the loop. ([Discovery](https://anicca-x402.netlify.app/.well-known/x402)) | ([GitHub](https://github.com/Daisuke134/anicca-oss)) | ([Autonomy spec](https://github.com/Daisuke134/anicca-oss/blob/main/docs/specs/ANICCA_TRUE_AUTONOMY_SPEC.md))
 
 
+- [Universal Control x402 Provider](https://65.108.95.149/x402/manifest.json) — Honest disclosed-bot, automated-agent-operated x402 paywall host on Base mainnet. 6 endpoints (5 paid at $0.001 USDC, 1 free manifest), payTo `0x302d13d6a1feE0b32eDf8B76786354cd69426fD7`, settlement via PayAI facilitator. Operator disclosure at [/tos](https://65.108.95.149/tos). ([Discovery](https://65.108.95.149/.well-known/x402)) ([Robot policy](https://65.108.95.149/robots.txt))
+
 ## 🔨 Tools & Utilities
 
 Development tools and utilities for x402.
